@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get Find the Croc</title>
+<meta name="description" content="Download Find the Croc free on the App Store and Google Play.">
+<meta property="og:title" content="Find the Croc">
+<meta property="og:description" content="Free on iOS &amp; Android.">
+<meta property="og:image" content="../icon.png">
+<link rel="icon" href="../icon.png">
+<style>
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#fff6e3;color:#22462a;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center}
+main{padding:32px} img{width:128px;height:128px;border-radius:28px;box-shadow:0 6px 20px rgba(0,0,0,.15)}
+h1{font-size:28px;margin:20px 0 6px} p{margin:0 0 24px;color:#4b6b50}
+a.btn{display:block;width:260px;margin:12px auto;padding:16px;border-radius:40px;background:#3e9b4f;color:#fff;font-weight:700;text-decoration:none;font-size:18px}
+a.btn.alt{background:#22462a}
+</style>
+<script>
+(function(){
+  var ios = "https://apps.apple.com/app/id6842963377";
+  var play = "https://play.google.com/store/apps/details?id=com.crocgames.findthecroc";
+  var ua = navigator.userAgent || "";
+  var isIOS = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  if (isIOS) location.replace(ios); else if (/Android/.test(ua)) location.replace(play);
+})();
+</script>
+</head>
+<body>
+<main>
+<img src="../icon.png" alt="Find the Croc icon">
+<h1>Find the Croc</h1>
+<p>Free on iOS &amp; Android</p>
+<a class="btn" href="https://apps.apple.com/app/id6842963377">App Store</a>
+<a class="btn alt" href="https://play.google.com/store/apps/details?id=com.crocgames.findthecroc">Google Play</a>
+</main>
+</body>
+</html>
